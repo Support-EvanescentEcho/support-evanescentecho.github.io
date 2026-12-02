@@ -66,6 +66,7 @@ const translations = {
         btnKofi: "Support Evanescent Echo on Ko-fi",
         footerCopy: "© 2026 Evanescent Echo. All rights reserved. Independently crafted.",
         footerTrust: "Your data and your access",
+        footerA11y: "Accessibility statement",
         footerInstall: "Installing on Windows and Linux"
     },
     es: {
@@ -106,6 +107,7 @@ const translations = {
         btnKofi: "Apoya a Evanescent Echo en Ko-fi",
         footerCopy: "© 2026 Evanescent Echo. Todos los derechos reservados. Desarrollo artesanal independiente.",
         footerTrust: "Tus datos y tu acceso",
+        footerA11y: "Declaración de accesibilidad",
         footerInstall: "Instalar en Windows y Linux"
     },
     de: {
@@ -146,6 +148,7 @@ const translations = {
         btnKofi: "Evanescent Echo auf Ko-fi unterstützen",
         footerCopy: "© 2026 Evanescent Echo. Alle Rechte vorbehalten. Unabhängig entwickelt.",
         footerTrust: "Deine Daten und dein Zugang",
+        footerA11y: "Erklärung zur Barrierefreiheit",
         footerInstall: "Installation unter Windows und Linux"
     },
     fr: {
@@ -186,6 +189,7 @@ const translations = {
         btnKofi: "Soutenir Evanescent Echo sur Ko-fi",
         footerCopy: "© 2026 Evanescent Echo. Tous droits réservés. Développement indépendant.",
         footerTrust: "Vos données et votre accès",
+        footerA11y: "Déclaration d'accessibilité",
         footerInstall: "Installer sous Windows et Linux"
     },
     it: {
@@ -226,6 +230,7 @@ const translations = {
         btnKofi: "Sostieni Evanescent Echo su Ko-fi",
         footerCopy: "© 2026 Evanescent Echo. Tutti i diritti riservati. Sviluppo artigianale indipendente.",
         footerTrust: "I tuoi dati e il tuo accesso",
+        footerA11y: "Dichiarazione di accessibilità",
         footerInstall: "Installare su Windows e Linux"
     },
     ja: {
@@ -266,6 +271,7 @@ const translations = {
         btnKofi: "Ko-fi で Evanescent Echo を応援する",
         footerCopy: "© 2026 Evanescent Echo. All rights reserved. 個人開発。",
         footerTrust: "データとアクセシビリティ",
+        footerA11y: "アクセシビリティに関する声明",
         footerInstall: "Windows と Linux へのインストール"
     },
     ko: {
@@ -306,6 +312,7 @@ const translations = {
         btnKofi: "Ko-fi에서 Evanescent Echo 후원하기",
         footerCopy: "© 2026 Evanescent Echo. All rights reserved. 독립 장인 개발.",
         footerTrust: "데이터와 접근성",
+        footerA11y: "접근성 성명",
         footerInstall: "Windows 및 Linux에 설치하기"
     },
     pt: {
@@ -346,6 +353,7 @@ const translations = {
         btnKofi: "Apoie a Evanescent Echo no Ko-fi",
         footerCopy: "© 2026 Evanescent Echo. Todos os direitos reservados. Desenvolvimento independente.",
         footerTrust: "Seus dados e seu acesso",
+        footerA11y: "Declaração de acessibilidade",
         footerInstall: "Instalar no Windows e no Linux"
     },
     ru: {
@@ -386,6 +394,7 @@ const translations = {
         btnKofi: "Поддержать Evanescent Echo на Ko-fi",
         footerCopy: "© 2026 Evanescent Echo. Все права защищены. Независимая разработка.",
         footerTrust: "Ваши данные и доступность",
+        footerA11y: "Заявление о доступности",
         footerInstall: "Установка в Windows и Linux"
     },
     zh: {
@@ -426,6 +435,7 @@ const translations = {
         btnKofi: "在 Ko-fi 上支持 Evanescent Echo",
         footerCopy: "© 2026 Evanescent Echo. 保留所有权利。独立手工打造。",
         footerTrust: "你的数据与无障碍",
+        footerA11y: "无障碍声明",
         footerInstall: "在 Windows 和 Linux 上安装"
     }
 };
@@ -477,6 +487,7 @@ function setLanguage(lang) {
         'btn-kofi': dict.btnKofi,
         'footer-copy': dict.footerCopy,
         'footer-trust': dict.footerTrust,
+        'footer-a11y': dict.footerA11y,
         'footer-install': dict.footerInstall
     };
 

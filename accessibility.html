@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="system">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessibility statement — Evanescent Echo</title>
+    <meta name="description" content="Accessibility statement for the Evanescent Echo websites: what they offer, how they were checked and their known limits.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Suite accessibility layer (WCAG 2.2 AA base + visitor preferences) -->
+    <link rel="stylesheet" href="/evanescent-web-a11y/a11y.css">
+    <script src="/evanescent-web-a11y/a11y.js"></script>
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <style>
+        /* Una sola página con un artículo por idioma, como trust.html */
+        .trust { display: none; max-width: 760px; margin: 0 auto; line-height: 1.7; }
+        body.lang-en .trust[lang="en"], body.lang-es .trust[lang="es"], body.lang-de .trust[lang="de"], body.lang-fr .trust[lang="fr"], body.lang-it .trust[lang="it"], body.lang-pt .trust[lang="pt"], body.lang-ru .trust[lang="ru"], body.lang-ja .trust[lang="ja"], body.lang-ko .trust[lang="ko"], body.lang-zh .trust[lang="zh"] { display: block; }
+        .trust h1 { font-family: 'Cormorant Garamond', serif; font-size: 2.6rem; font-weight: 500; margin-bottom: 0.5rem; }
+        .trust h2 { font-family: 'Cormorant Garamond', serif; font-size: 1.8rem; font-weight: 500; color: var(--primary); margin: 2.5rem 0 0.75rem; }
+        .trust p, .trust li { color: var(--text); margin-bottom: 0.75rem; }
+        .trust ul { padding-left: 1.25rem; }
+        .trust .lead { font-size: 1.15rem; color: var(--text-muted); }
+        .trust .notice { border: 1px solid var(--border); background: var(--surface-variant); border-radius: 12px; padding: 1rem 1.25rem; margin: 1.5rem 0; }
+        .trust .notice strong { color: var(--primary); }
+        .trust a { color: var(--primary); }
+        .trust .back { display: inline-block; margin-bottom: 2rem; }
+    </style>
+</head>
+<body class="lang-en">
+
+    <header>
+        <a href="index.html" class="brand">
+            <img src="assets/evanescent_echo_seal.png" alt="" class="brand-icon">
+            <span class="brand-title" translate="no">Evanescent Echo</span>
+        </a>
+
+        <div class="controls" data-a11y-slot>
+            <select id="theme-select" class="select-control" onchange="setTheme(this.value)" aria-label="Theme">
+                <option value="light" id="theme-light">Light</option>
+                <option value="dark" id="theme-dark">Dark</option>
+                <option value="system" id="theme-system" selected>System</option>
+            </select>
+
+            <select id="lang-select" translate="no" class="select-control" onchange="setLanguage(this.value)" aria-label="Language">
+                <option value="en" selected>English</option>
+                <option value="es">Español</option>
+                <option value="de">Deutsch</option>
+                <option value="fr">Français</option>
+                <option value="it">Italiano</option>
+                <option value="ja">日本語</option>
+                <option value="ko">한국어</option>
+                <option value="pt">Português</option>
+                <option value="ru">Русский</option>
+                <option value="zh">中文</option>
+            </select>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- ===================== ENGLISH ===================== -->
+        <article class="trust" lang="en">
+            <a href="index.html" class="back">← Evanescent Echo</a>
+            <h1>Accessibility statement</h1>
+            <p class="lead">This statement covers the Evanescent Echo websites: this portal and the project websites under support-evanescentecho.github.io (Hours Lived, Echoes of Them and the rest of the suite as each one is published). For the apps themselves, see <a href="trust.html">Your data and your access</a>.</p>
+
+            <div class="notice">
+                <p><strong>An honest note.</strong> This is a self-assessment written by me, the developer. No regulator, certification body or independent auditor has reviewed these websites. It describes what I have done and checked; it is not a certificate.</p>
+            </div>
+
+            <h2>Status</h2>
+            <p>The aim is level AA of the Web Content Accessibility Guidelines (WCAG) 2.2, the level the European standard EN 301 549 uses for the web. The websites are <strong>partially conformant</strong>: the automated checks below find no problems, but the pages have not yet been tested by hand with a screen reader, so I cannot say that they fully conform.</p>
+
+            <h2>What the websites offer</h2>
+            <ul>
+                <li>A "Skip to content" link, a focus outline that is visible on any background, and every control reachable with the keyboard.</li>
+                <li>Respect for your system settings: light or dark theme, reduced motion and high contrast, including the contrast themes of Windows.</li>
+                <li>An Accessibility button on every page: text size up to 200 %, a readable typeface, more space between lines and letters, underlined links, high contrast, less motion and a stronger focus outline. Your choices stay in your browser and apply to every Evanescent Echo website; nothing is sent anywhere.</li>
+                <li>Pages in 10 languages, each with its language declared so screen readers pronounce it correctly.</li>
+            </ul>
+
+            <h2>How it was checked</h2>
+            <p>Every page goes through an automated test that I run before publishing changes:</p>
+            <ul>
+                <li>axe-core with the WCAG 2.0, 2.1 and 2.2 rules for levels A and AA, in light and dark themes, with high contrast on and off.</li>
+                <li>No sideways scrolling at 320 and 375 pixels wide with text at 200 % and wider spacing.</li>
+                <li>The keyboard: "Skip to content" comes first with the Tab key, and the Accessibility panel has a name, closes with Esc and returns the focus to its button. Your choices are saved and carry over to the other websites.</li>
+            </ul>
+            <p>Automated tools find only part of the problems. Last check: 2 December 2026.</p>
+
+            <h2>Known limits</h2>
+            <ul>
+                <li>The pages have not been tested by hand yet with screen readers (NVDA, JAWS, VoiceOver, TalkBack).</li>
+                <li>Some decorative illustrations keep their own colours in high contrast.</li>
+                <li>Pages on other sites linked from here, such as GitHub downloads, Ko-fi or Google Play, are not mine, and I cannot change how accessible they are.</li>
+                <li>The readable typeface comes from Google Fonts and is loaded only when you switch it on.</li>
+            </ul>
+
+            <h2>Tell me about a problem</h2>
+            <p>If something gets in your way — a page you cannot read, a control you cannot reach, a claim on this page that is wrong — please write to <a translate="no" href="mailto:support.evanescentecho@gmail.com">support.evanescentecho@gmail.com</a>. Tell me which page it was and, if you can, the browser and assistive technology you use. I read every message myself, and I will try to fix it or to give you the content in another way.</p>
+            <p class="lead">Statement prepared on 2 December 2026 by self-assessment. Last reviewed: 2 December 2026.</p>
+        </article>
+
+        <!-- ===================== ESPAÑOL ===================== -->
+        <article class="trust" lang="es">
+            <a href="index.html" class="back">← Evanescent Echo</a>
+            <h1>Declaración de accesibilidad</h1>
+            <p class="lead">Esta declaración cubre las webs de Evanescent Echo: este portal y las webs de cada proyecto en support-evanescentecho.github.io (Hours Lived, Echoes of Them y el resto de la suite a medida que se publica). Para las apps, consulta <a href="trust.html">Tus datos y tu acceso</a>.</p>
+
+            <div class="notice">
+                <p><strong>Una nota honesta.</strong> Esta es una autoevaluación escrita por mí, el desarrollador. Ningún organismo regulador, entidad certificadora ni auditor independiente ha revisado estas webs. Describe lo que he hecho y comprobado; no es un certificado.</p>
+            </div>
+
+            <h2>Estado</h2>
+            <p>El objetivo es el nivel AA de las Pautas de Accesibilidad para el Contenido Web (WCAG) 2.2, el nivel que usa para la web la norma europea EN 301 549. Las webs son <strong>parcialmente conformes</strong>: las comprobaciones automáticas de abajo no encuentran problemas, pero las páginas todavía no se han probado a mano con un lector de pantalla, así que no puedo decir que cumplan del todo.</p>
+
+            <h2>Qué ofrecen las webs</h2>
+            <ul>
+                <li>Un enlace «Saltar al contenido», un contorno de foco visible sobre cualquier fondo y todos los controles accesibles con el teclado.</li>
+                <li>Respeto por los ajustes de tu sistema: tema claro u oscuro, movimiento reducido y alto contraste, incluidos los temas de contraste de Windows.</li>
+                <li>Un botón Accesibilidad en cada página: texto hasta el 200 %, una tipografía legible, más espacio entre líneas y letras, enlaces subrayados, alto contraste, menos movimiento y un contorno de foco más marcado. Lo que elijas se queda en tu navegador y vale en todas las webs de Evanescent Echo; no se envía a ninguna parte.</li>
+                <li>Páginas en 10 idiomas, cada una con su idioma declarado para que los lectores de pantalla lo pronuncien bien.</li>
+            </ul>
+
+            <h2>Cómo se ha comprobado</h2>
+            <p>Cada página pasa una prueba automática que ejecuto antes de publicar cambios:</p>
+            <ul>
+                <li>axe-core con las reglas de WCAG 2.0, 2.1 y 2.2 de los niveles A y AA, en tema claro y oscuro, con el alto contraste activado y sin activar.</li>
+                <li>Sin desplazamiento lateral a 320 y 375 píxeles de ancho con el texto al 200 % y más espaciado.</li>
+                <li>El teclado: «Saltar al contenido» es lo primero con la tecla Tab, y el panel de Accesibilidad tiene nombre, se cierra con Esc y devuelve el foco a su botón. Lo que eliges se guarda y vale en las demás webs.</li>
+            </ul>
+            <p>Las herramientas automáticas solo encuentran una parte de los problemas. Última comprobación: 2 de diciembre de 2026.</p>
+
+            <h2>Límites conocidos</h2>
+            <ul>
+                <li>Las páginas todavía no se han probado a mano con lectores de pantalla (NVDA, JAWS, VoiceOver, TalkBack).</li>
+                <li>Algunas ilustraciones decorativas mantienen sus propios colores con el alto contraste.</li>
+                <li>Las páginas de otros sitios enlazadas desde aquí, como las descargas de GitHub, Ko-fi o Google Play, no son mías y no puedo cambiar lo accesibles que son.</li>
+                <li>La tipografía legible viene de Google Fonts y solo se carga cuando la activas.</li>
+            </ul>
+
+            <h2>Cuéntame un problema</h2>
+            <p>Si algo te lo pone difícil —una página que no puedes leer, un control al que no llegas, algo de esta página que no es cierto—, escríbeme a <a translate="no" href="mailto:support.evanescentecho@gmail.com">support.evanescentecho@gmail.com</a>. Dime en qué página fue y, si puedes, qué navegador y qué tecnología de apoyo usas. Leo cada mensaje yo mismo e intentaré arreglarlo o darte el contenido de otra forma.</p>
+            <p class="lead">Declaración preparada el 2 de diciembre de 2026 mediante autoevaluación. Última revisión: 2 de diciembre de 2026.</p>
+        </article>
+
+        <!-- ===================== DEUTSCH ===================== -->
+        <article class="trust" lang="de">
+            <a href="index.html" class="back">← Evanescent Echo</a>
+            <h1>Erklärung zur Barrierefreiheit</h1>
+            <p class="lead">Diese Erklärung gilt für die Websites von Evanescent Echo: dieses Portal und die Projekt-Websites unter support-evanescentecho.github.io (Hours Lived, Echoes of Them und der Rest der Suite, sobald er veröffentlicht wird). Zu den Apps selbst siehe <a href="trust.html">Deine Daten und dein Zugang</a>.</p>
+
+            <div class="notice">
+                <p><strong>Ein ehrlicher Hinweis.</strong> Dies ist eine Selbstbewertung, die ich als Entwickler geschrieben habe. Keine Behörde, keine Zertifizierungsstelle und kein unabhängiger Prüfer hat diese Websites geprüft. Sie beschreibt, was ich getan und geprüft habe; sie ist kein Zertifikat.</p>
+            </div>
+
+            <h2>Stand</h2>
+            <p>Ziel ist die Stufe AA der Web Content Accessibility Guidelines (WCAG) 2.2, die Stufe, die die europäische Norm EN 301 549 für das Web verwendet. Die Websites sind <strong>teilweise konform</strong>: Die automatischen Prüfungen unten finden keine Probleme, aber die Seiten wurden noch nicht von Hand mit einem Screenreader getestet. Deshalb kann ich nicht sagen, dass sie vollständig konform sind.</p>
+
+            <h2>Was die Websites bieten</h2>
+            <ul>
+                <li>Einen Link „Zum Inhalt springen“, einen Fokusrahmen, der auf jedem Hintergrund sichtbar ist, und alle Bedienelemente per Tastatur erreichbar.</li>
+                <li>Respekt vor deinen Systemeinstellungen: helles oder dunkles Design, reduzierte Bewegung und hoher Kontrast, auch die Kontrastdesigns von Windows.</li>
+                <li>Eine Schaltfläche „Barrierefreiheit“ auf jeder Seite: Textgröße bis 200 %, eine gut lesbare Schrift, mehr Abstand zwischen Zeilen und Buchstaben, unterstrichene Links, hoher Kontrast, weniger Bewegung und ein deutlicherer Fokusrahmen. Deine Auswahl bleibt in deinem Browser und gilt auf allen Websites von Evanescent Echo; nichts wird irgendwohin gesendet.</li>
+                <li>Seiten in 10 Sprachen, jede mit angegebener Sprache, damit Screenreader sie richtig aussprechen.</li>
+            </ul>
+
+            <h2>Wie geprüft wurde</h2>
+            <p>Jede Seite durchläuft einen automatischen Test, den ich vor dem Veröffentlichen von Änderungen ausführe:</p>
+            <ul>
+                <li>axe-core mit den Regeln von WCAG 2.0, 2.1 und 2.2 für die Stufen A und AA, im hellen und dunklen Design, mit und ohne hohen Kontrast.</li>
+                <li>Kein seitliches Scrollen bei 320 und 375 Pixeln Breite mit Text bei 200 % und größeren Abständen.</li>
+                <li>Die Tastatur: „Zum Inhalt springen“ kommt mit der Tab-Taste zuerst, und das Barrierefreiheits-Panel hat einen Namen, schließt mit Esc und gibt den Fokus an seine Schaltfläche zurück. Deine Auswahl wird gespeichert und gilt auch auf den anderen Websites.</li>
+            </ul>
+            <p>Automatische Werkzeuge finden nur einen Teil der Probleme. Letzte Prüfung: 2. Dezember 2026.</p>
+
+            <h2>Bekannte Grenzen</h2>
+            <ul>
+                <li>Die Seiten wurden noch nicht von Hand mit Screenreadern (NVDA, JAWS, VoiceOver, TalkBack) getestet.</li>
+                <li>Einige dekorative Illustrationen behalten bei hohem Kontrast ihre eigenen Farben.</li>
+                <li>Seiten anderer Anbieter, auf die hier verlinkt wird, etwa GitHub-Downloads, Ko-fi oder Google Play, gehören nicht mir, und ich kann ihre Barrierefreiheit nicht ändern.</li>
+                <li>Die gut lesbare Schrift kommt von Google Fonts und wird nur geladen, wenn du sie einschaltest.</li>
+            </ul>
+
+            <h2>Erzähl mir von einem Problem</h2>
+            <p>Wenn dir etwas im Weg steht — eine Seite, die du nicht lesen kannst, ein Bedienelement, das du nicht erreichst, eine Aussage auf dieser Seite, die nicht stimmt —, schreib bitte an <a translate="no" href="mailto:support.evanescentecho@gmail.com">support.evanescentecho@gmail.com</a>. Sag mir, um welche Seite es ging und, wenn möglich, welchen Browser und welche Hilfstechnologie du nutzt. Ich lese jede Nachricht selbst und versuche, es zu beheben oder dir den Inhalt auf anderem Weg zu geben.</p>
+            <p class="lead">Erklärung erstellt am 2. Dezember 2026 durch Selbstbewertung. Zuletzt überprüft: 2. Dezember 2026.</p>
+        </article>
+
+        <!-- ===================== FRANÇAIS ===================== -->
+        <article class="trust" lang="fr">
+            <a href="index.html" class="back">← Evanescent Echo</a>
+            <h1>Déclaration d'accessibilité</h1>
+            <p class="lead">Cette déclaration couvre les sites web d'Evanescent Echo : ce portail et les sites des projets sur support-evanescentecho.github.io (Hours Lived, Echoes of Them et le reste de la suite au fur et à mesure de sa publication). Pour les applications elles-mêmes, voir <a href="trust.html">Vos données et votre accès</a>.</p>
+
+            <div class="notice">
+                <p><strong>Une note honnête.</strong> Ceci est une auto-évaluation rédigée par moi, le développeur. Aucun régulateur, organisme de certification ni auditeur indépendant n'a examiné ces sites. Elle décrit ce que j'ai fait et vérifié ; ce n'est pas un certificat.</p>
+            </div>
+
+            <h2>État</h2>
+            <p>L'objectif est le niveau AA des Règles pour l'accessibilité des contenus web (WCAG) 2.2, le niveau que la norme européenne EN 301 549 retient pour le web. Les sites sont <strong>partiellement conformes</strong> : les vérifications automatiques ci-dessous ne trouvent aucun problème, mais les pages n'ont pas encore été testées à la main avec un lecteur d'écran, je ne peux donc pas dire qu'elles sont totalement conformes.</p>
+
+            <h2>Ce que proposent les sites</h2>
+            <ul>
+                <li>Un lien « Aller au contenu », un contour de focus visible sur n'importe quel fond et toutes les commandes accessibles au clavier.</li>
+                <li>Le respect des réglages de votre système : thème clair ou sombre, réduction des animations et contraste élevé, y compris les thèmes de contraste de Windows.</li>
+                <li>Un bouton Accessibilité sur chaque page : taille du texte jusqu'à 200 %, une police lisible, plus d'espace entre les lignes et les lettres, liens soulignés, contraste élevé, moins de mouvement et un contour de focus plus marqué. Vos choix restent dans votre navigateur et s'appliquent à tous les sites d'Evanescent Echo ; rien n'est envoyé nulle part.</li>
+                <li>Des pages en 10 langues, chacune avec sa langue déclarée pour que les lecteurs d'écran la prononcent correctement.</li>
+            </ul>
+
+            <h2>Comment cela a été vérifié</h2>
+            <p>Chaque page passe un test automatique que je lance avant de publier des modifications :</p>
+            <ul>
+                <li>axe-core avec les règles WCAG 2.0, 2.1 et 2.2 des niveaux A et AA, en thème clair et sombre, avec et sans contraste élevé.</li>
+                <li>Aucun défilement horizontal à 320 et 375 pixels de large avec le texte à 200 % et un espacement plus grand.</li>
+                <li>Le clavier : « Aller au contenu » vient en premier avec la touche Tab, et le panneau Accessibilité a un nom, se ferme avec Échap et rend le focus à son bouton. Vos choix sont enregistrés et valent aussi sur les autres sites.</li>
+            </ul>
+            <p>Les outils automatiques ne trouvent qu'une partie des problèmes. Dernière vérification : 2 décembre 2026.</p>
+
+            <h2>Limites connues</h2>
+            <ul>
+                <li>Les pages n'ont pas encore été testées à la main avec des lecteurs d'écran (NVDA, JAWS, VoiceOver, TalkBack).</li>
+                <li>Certaines illustrations décoratives gardent leurs propres couleurs en contraste élevé.</li>
+                <li>Les pages d'autres sites liées d'ici, comme les téléchargements GitHub, Ko-fi ou Google Play, ne sont pas les miennes et je ne peux pas changer leur accessibilité.</li>
+                <li>La police lisible vient de Google Fonts et n'est chargée que lorsque vous l'activez.</li>
+            </ul>
+
+            <h2>Signalez-moi un problème</h2>
+            <p>Si quelque chose vous gêne — une page que vous ne pouvez pas lire, une commande que vous n'atteignez pas, une affirmation de cette page qui est fausse —, écrivez à <a translate="no" href="mailto:support.evanescentecho@gmail.com">support.evanescentecho@gmail.com</a>. Indiquez-moi la page et, si possible, le navigateur et la technologie d'assistance que vous utilisez. Je lis chaque message moi-même et j'essaierai de corriger le problème ou de vous donner le contenu autrement.</p>
+            <p class="lead">Déclaration établie le 2 décembre 2026 par auto-évaluation. Dernière révision : 2 décembre 2026.</p>
+        </article>
+
+        <!-- ===================== ITALIANO ===================== -->
+        <article class="trust" lang="it">
+            <a href="index.html" class="back">← Evanescent Echo</a>
+            <h1>Dichiarazione di accessibilità</h1>
+            <p class="lead">Questa dichiarazione riguarda i siti web di Evanescent Echo: questo portale e i siti dei progetti su support-evanescentecho.github.io (Hours Lived, Echoes of Them e il resto della suite man mano che viene pubblicato). Per le app, vedi <a href="trust.html">I tuoi dati e il tuo accesso</a>.</p>
+
+            <div class="notice">
+                <p><strong>Una nota onesta.</strong> Questa è un'autovalutazione scritta da me, lo sviluppatore. Nessun ente regolatore, organismo di certificazione o revisore indipendente ha esaminato questi siti. Descrive ciò che ho fatto e verificato; non è un certificato.</p>
+            </div>
+
+            <h2>Stato</h2>
+            <p>L'obiettivo è il livello AA delle Linee guida per l'accessibilità dei contenuti web (WCAG) 2.2, il livello che la norma europea EN 301 549 adotta per il web. I siti sono <strong>parzialmente conformi</strong>: i controlli automatici qui sotto non trovano problemi, ma le pagine non sono ancora state provate a mano con uno screen reader, quindi non posso dire che siano pienamente conformi.</p>
+
+            <h2>Cosa offrono i siti</h2>
+            <ul>
+                <li>Un collegamento «Vai al contenuto», un contorno di focus visibile su qualsiasi sfondo e tutti i comandi raggiungibili da tastiera.</li>
+                <li>Il rispetto delle impostazioni del tuo sistema: tema chiaro o scuro, movimento ridotto e contrasto elevato, compresi i temi a contrasto di Windows.</li>
+                <li>Un pulsante Accessibilità in ogni pagina: testo fino al 200 %, un carattere leggibile, più spazio tra righe e lettere, link sottolineati, contrasto elevato, meno movimento e un contorno di focus più marcato. Le tue scelte restano nel tuo browser e valgono su tutti i siti di Evanescent Echo; nulla viene inviato altrove.</li>
+                <li>Pagine in 10 lingue, ognuna con la propria lingua dichiarata perché gli screen reader la pronuncino correttamente.</li>
+            </ul>
+
+            <h2>Come è stato verificato</h2>
+            <p>Ogni pagina passa un test automatico che eseguo prima di pubblicare modifiche:</p>
+            <ul>
+                <li>axe-core con le regole WCAG 2.0, 2.1 e 2.2 dei livelli A e AA, con tema chiaro e scuro, con il contrasto elevato attivo e non.</li>
+                <li>Nessuno scorrimento orizzontale a 320 e 375 pixel di larghezza con il testo al 200 % e spaziatura maggiore.</li>
+                <li>La tastiera: «Vai al contenuto» arriva per primo con il tasto Tab, e il pannello Accessibilità ha un nome, si chiude con Esc e restituisce il focus al suo pulsante. Le tue scelte vengono salvate e valgono anche sugli altri siti.</li>
+            </ul>
+            <p>Gli strumenti automatici trovano solo una parte dei problemi. Ultimo controllo: 2 dicembre 2026.</p>
+
+            <h2>Limiti noti</h2>
+            <ul>
+                <li>Le pagine non sono ancora state provate a mano con screen reader (NVDA, JAWS, VoiceOver, TalkBack).</li>
+                <li>Alcune illustrazioni decorative mantengono i propri colori con il contrasto elevato.</li>
+                <li>Le pagine di altri siti collegate da qui, come i download di GitHub, Ko-fi o Google Play, non sono mie e non posso cambiarne l'accessibilità.</li>
+                <li>Il carattere leggibile arriva da Google Fonts e viene caricato solo quando lo attivi.</li>
+            </ul>
+
+            <h2>Segnalami un problema</h2>
+            <p>Se qualcosa ti ostacola — una pagina che non riesci a leggere, un comando che non raggiungi, un'affermazione di questa pagina che non è vera — scrivi a <a translate="no" href="mailto:support.evanescentecho@gmail.com">support.evanescentecho@gmail.com</a>. Dimmi di quale pagina si tratta e, se puoi, quale browser e quale tecnologia assistiva usi. Leggo ogni messaggio personalmente e cercherò di correggere il problema o di darti il contenuto in un altro modo.</p>
+            <p class="lead">Dichiarazione redatta il 2 dicembre 2026 tramite autovalutazione. Ultima revisione: 2 dicembre 2026.</p>
+        </article>
+
+        <!-- ===================== PORTUGUÊS ===================== -->
+        <article class="trust" lang="pt">
+            <a href="index.html" class="back">← Evanescent Echo</a>
+            <h1>Declaração de acessibilidade</h1>
+            <p class="lead">Esta declaração abrange os sites da Evanescent Echo: este portal e os sites de cada projeto em support-evanescentecho.github.io (Hours Lived, Echoes of Them e o resto da suíte à medida que for publicado). Para os aplicativos, veja <a href="trust.html">Seus dados e seu acesso</a>.</p>
+
+            <div class="notice">
+                <p><strong>Uma nota honesta.</strong> Esta é uma autoavaliação escrita por mim, o desenvolvedor. Nenhum órgão regulador, entidade certificadora ou auditor independente revisou estes sites. Ela descreve o que fiz e verifiquei; não é um certificado.</p>
+            </div>
+
+            <h2>Situação</h2>
+            <p>O objetivo é o nível AA das Diretrizes de Acessibilidade para Conteúdo Web (WCAG) 2.2, o nível que a norma europeia EN 301 549 usa para a web. Os sites são <strong>parcialmente conformes</strong>: as verificações automáticas abaixo não encontram problemas, mas as páginas ainda não foram testadas manualmente com um leitor de tela, então não posso dizer que estejam totalmente conformes.</p>
+
+            <h2>O que os sites oferecem</h2>
+            <ul>
+                <li>Um link "Ir para o conteúdo", um contorno de foco visível em qualquer fundo e todos os controles acessíveis pelo teclado.</li>
+                <li>Respeito pelas configurações do seu sistema: tema claro ou escuro, movimento reduzido e alto contraste, incluindo os temas de contraste do Windows.</li>
+                <li>Um botão Acessibilidade em cada página: texto até 200 %, uma fonte legível, mais espaço entre linhas e letras, links sublinhados, alto contraste, menos movimento e um contorno de foco mais forte. Suas escolhas ficam no seu navegador e valem em todos os sites da Evanescent Echo; nada é enviado a lugar nenhum.</li>
+                <li>Páginas em 10 idiomas, cada uma com seu idioma declarado para que os leitores de tela o pronunciem corretamente.</li>
+            </ul>
+
+            <h2>Como foi verificado</h2>
+            <p>Cada página passa por um teste automático que executo antes de publicar mudanças:</p>
+            <ul>
+                <li>axe-core com as regras das WCAG 2.0, 2.1 e 2.2 para os níveis A e AA, nos temas claro e escuro, com o alto contraste ligado e desligado.</li>
+                <li>Nenhuma rolagem lateral com 320 e 375 pixels de largura, com o texto em 200 % e espaçamento maior.</li>
+                <li>O teclado: "Ir para o conteúdo" vem primeiro com a tecla Tab, e o painel de Acessibilidade tem nome, fecha com Esc e devolve o foco ao seu botão. Suas escolhas são salvas e valem também nos outros sites.</li>
+            </ul>
+            <p>Ferramentas automáticas encontram apenas parte dos problemas. Última verificação: 2 de dezembro de 2026.</p>
+
+            <h2>Limites conhecidos</h2>
+            <ul>
+                <li>As páginas ainda não foram testadas manualmente com leitores de tela (NVDA, JAWS, VoiceOver, TalkBack).</li>
+                <li>Algumas ilustrações decorativas mantêm suas próprias cores no alto contraste.</li>
+                <li>As páginas de outros sites com links daqui, como os downloads do GitHub, o Ko-fi ou o Google Play, não são minhas, e não posso mudar a acessibilidade delas.</li>
+                <li>A fonte legível vem do Google Fonts e só é carregada quando você a ativa.</li>
+            </ul>
+
+            <h2>Conte-me um problema</h2>
+            <p>Se algo atrapalhar você — uma página que não consegue ler, um controle que não alcança, uma afirmação desta página que está errada —, escreva para <a translate="no" href="mailto:support.evanescentecho@gmail.com">support.evanescentecho@gmail.com</a>. Diga qual página foi e, se puder, qual navegador e qual tecnologia assistiva você usa. Leio cada mensagem pessoalmente e vou tentar corrigir ou entregar o conteúdo de outra forma.</p>
+            <p class="lead">Declaração preparada em 2 de dezembro de 2026 por autoavaliação. Última revisão: 2 de dezembro de 2026.</p>
+        </article>
+
+        <!-- ===================== РУССКИЙ ===================== -->
+        <article class="trust" lang="ru">
+            <a href="index.html" class="back">← Evanescent Echo</a>
+            <h1>Заявление о доступности</h1>
+            <p class="lead">Это заявление относится к сайтам Evanescent Echo: этому порталу и сайтам проектов на support-evanescentecho.github.io (Hours Lived, Echoes of Them и остальным приложениям набора по мере их публикации). О самих приложениях — на странице <a href="trust.html">Ваши данные и доступность</a>.</p>
+
+            <div class="notice">
+                <p><strong>Честное замечание.</strong> Это самооценка, написанная мной, разработчиком. Ни регулятор, ни орган сертификации, ни независимый аудитор эти сайты не проверял. Здесь описано, что я сделал и проверил; это не сертификат.</p>
+            </div>
+
+            <h2>Статус</h2>
+            <p>Цель — уровень AA Руководства по доступности веб-контента (WCAG) 2.2, тот уровень, который европейский стандарт EN 301 549 применяет к вебу. Сайты <strong>частично соответствуют</strong> ему: автоматические проверки ниже не находят проблем, но страницы ещё не проверялись вручную с программой экранного доступа, поэтому я не могу утверждать полное соответствие.</p>
+
+            <h2>Что предлагают сайты</h2>
+            <ul>
+                <li>Ссылку «Перейти к содержимому», рамку фокуса, видимую на любом фоне, и доступ ко всем элементам управления с клавиатуры.</li>
+                <li>Учёт настроек вашей системы: светлая или тёмная тема, уменьшение движения и высокая контрастность, включая контрастные темы Windows.</li>
+                <li>Кнопку «Доступность» на каждой странице: текст до 200 %, удобочитаемый шрифт, больше расстояния между строками и буквами, подчёркнутые ссылки, высокая контрастность, меньше движения и более заметная рамка фокуса. Ваш выбор хранится в вашем браузере и действует на всех сайтах Evanescent Echo; никуда ничего не отправляется.</li>
+                <li>Страницы на 10 языках, у каждой указан её язык, чтобы программы экранного доступа произносили текст правильно.</li>
+            </ul>
+
+            <h2>Как проводилась проверка</h2>
+            <p>Каждая страница проходит автоматический тест, который я запускаю перед публикацией изменений:</p>
+            <ul>
+                <li>axe-core с правилами WCAG 2.0, 2.1 и 2.2 уровней A и AA, в светлой и тёмной теме, с высокой контрастностью и без неё.</li>
+                <li>Отсутствие горизонтальной прокрутки при ширине 320 и 375 пикселей, тексте 200 % и увеличенных интервалах.</li>
+                <li>Клавиатура: «Перейти к содержимому» идёт первым при нажатии Tab, а панель «Доступность» имеет название, закрывается клавишей Esc и возвращает фокус на свою кнопку. Ваш выбор сохраняется и действует и на других сайтах.</li>
+            </ul>
+            <p>Автоматические инструменты находят лишь часть проблем. Последняя проверка: 2 декабря 2026 г.</p>
+
+            <h2>Известные ограничения</h2>
+            <ul>
+                <li>Страницы ещё не проверялись вручную с программами экранного доступа (NVDA, JAWS, VoiceOver, TalkBack).</li>
+                <li>Некоторые декоративные иллюстрации сохраняют свои цвета в режиме высокой контрастности.</li>
+                <li>Страницы других сайтов, на которые здесь есть ссылки, например загрузки на GitHub, Ko-fi или Google Play, мне не принадлежат, и я не могу изменить их доступность.</li>
+                <li>Удобочитаемый шрифт загружается из Google Fonts и только тогда, когда вы его включаете.</li>
+            </ul>
+
+            <h2>Сообщите мне о проблеме</h2>
+            <p>Если что-то мешает — страница, которую не удаётся прочитать, элемент, до которого не добраться, утверждение на этой странице, которое неверно, — напишите на <a translate="no" href="mailto:support.evanescentecho@gmail.com">support.evanescentecho@gmail.com</a>. Укажите страницу и, если можете, браузер и вспомогательную технологию, которыми пользуетесь. Я сам читаю каждое письмо и постараюсь исправить проблему или передать вам содержимое другим способом.</p>
+            <p class="lead">Заявление подготовлено 2 декабря 2026 г. на основе самооценки. Последний пересмотр: 2 декабря 2026 г.</p>
+        </article>
+
+        <!-- ===================== 日本語 ===================== -->
+        <article class="trust" lang="ja">
+            <a href="index.html" class="back">← Evanescent Echo</a>
+            <h1>アクセシビリティに関する声明</h1>
+            <p class="lead">この声明は Evanescent Echo のウェブサイト、つまりこのポータルと support-evanescentecho.github.io にある各プロジェクトのサイト（Hours Lived、Echoes of Them、そして公開され次第スイートのほかのアプリ）を対象とします。アプリ自体については<a href="trust.html">データとアクセシビリティ</a>をご覧ください。</p>
+
+            <div class="notice">
+                <p><strong>正直なお知らせ。</strong>これは開発者である私自身が書いた自己評価です。規制機関、認証機関、独立した監査人がこれらのサイトを審査したことはありません。私が行い、確認したことを説明するもので、認証ではありません。</p>
+            </div>
+
+            <h2>適合状況</h2>
+            <p>目標は Web コンテンツ・アクセシビリティ・ガイドライン（WCAG）2.2 のレベル AA で、欧州規格 EN 301 549 がウェブに用いるレベルです。これらのサイトは<strong>一部準拠</strong>です。下記の自動チェックでは問題は見つかっていませんが、スクリーンリーダーを使った手作業のテストはまだ行っていないため、完全に準拠しているとは言えません。</p>
+
+            <h2>サイトが提供するもの</h2>
+            <ul>
+                <li>「本文へ移動」リンク、どんな背景でも見えるフォーカス枠、そしてキーボードで操作できるすべてのコントロール。</li>
+                <li>システム設定の尊重：ライトまたはダークのテーマ、視差効果を減らす設定、ハイコントラスト（Windows のコントラストテーマを含む）。</li>
+                <li>各ページの「アクセシビリティ」ボタン：最大 200 % の文字サイズ、読みやすい書体、行間と文字間の拡大、リンクの下線、ハイコントラスト、動きの削減、より太いフォーカス枠。選択はブラウザー内に保存され、Evanescent Echo のすべてのサイトに適用されます。どこにも送信されません。</li>
+                <li>10 言語のページ。スクリーンリーダーが正しく読み上げられるよう、各ページに言語を指定しています。</li>
+            </ul>
+
+            <h2>確認の方法</h2>
+            <p>変更を公開する前に、すべてのページで自動テストを実行しています：</p>
+            <ul>
+                <li>axe-core による WCAG 2.0、2.1、2.2 のレベル A と AA のルールのチェック。ライトとダークのテーマで、ハイコントラストのオンとオフの両方。</li>
+                <li>幅 320 ピクセルと 375 ピクセル、文字サイズ 200 %、間隔を広げた状態で横スクロールが出ないこと。</li>
+                <li>キーボード：Tab キーで最初に「本文へ移動」に移り、アクセシビリティのパネルには名前があり、Esc で閉じてフォーカスがボタンに戻ること。選択は保存され、ほかのサイトにも引き継がれること。</li>
+            </ul>
+            <p>自動ツールで見つかるのは問題の一部だけです。最終確認：2026 年 12 月 2 日。</p>
+
+            <h2>既知の制限</h2>
+            <ul>
+                <li>スクリーンリーダー（NVDA、JAWS、VoiceOver、TalkBack）を使った手作業のテストはまだ行っていません。</li>
+                <li>一部の装飾的なイラストは、ハイコントラストでも独自の色のままです。</li>
+                <li>ここからリンクしているほかのサイトのページ（GitHub のダウンロード、Ko-fi、Google Play など）は私のものではなく、そのアクセシビリティを変えることはできません。</li>
+                <li>読みやすい書体は Google Fonts から読み込まれ、オンにしたときだけ読み込まれます。</li>
+            </ul>
+
+            <h2>問題をお知らせください</h2>
+            <p>読めないページ、届かないコントロール、このページの誤った記述など、何か妨げになるものがあれば <a translate="no" href="mailto:support.evanescentecho@gmail.com">support.evanescentecho@gmail.com</a> までお知らせください。どのページか、可能であればお使いのブラウザーと支援技術も教えてください。すべてのメッセージに自分で目を通し、修正するか、別の方法で内容をお届けするよう努めます。</p>
+            <p class="lead">この声明は 2026 年 12 月 2 日に自己評価により作成しました。最終見直し：2026 年 12 月 2 日。</p>
+        </article>
+
+        <!-- ===================== 한국어 ===================== -->
+        <article class="trust" lang="ko">
+            <a href="index.html" class="back">← Evanescent Echo</a>
+            <h1>접근성 성명</h1>
+            <p class="lead">이 성명은 Evanescent Echo 웹사이트, 즉 이 포털과 support-evanescentecho.github.io에 있는 각 프로젝트 사이트(Hours Lived, Echoes of Them, 그리고 공개되는 대로 제품군의 나머지 앱)에 적용됩니다. 앱 자체에 대해서는 <a href="trust.html">데이터와 접근성</a>을 참고하세요.</p>
+
+            <div class="notice">
+                <p><strong>솔직한 안내.</strong> 이 문서는 개발자인 제가 직접 작성한 자체 평가입니다. 어떤 규제 기관, 인증 기관, 독립 감사인도 이 사이트들을 검토하지 않았습니다. 제가 한 일과 확인한 내용을 설명할 뿐, 인증서가 아닙니다.</p>
+            </div>
+
+            <h2>준수 상태</h2>
+            <p>목표는 웹 콘텐츠 접근성 지침(WCAG) 2.2의 AA 수준이며, 이는 유럽 표준 EN 301 549가 웹에 적용하는 수준입니다. 이 사이트들은 <strong>부분적으로 준수</strong>합니다. 아래의 자동 검사에서는 문제가 발견되지 않았지만, 아직 화면 낭독기로 직접 테스트하지 않았기 때문에 완전히 준수한다고 말할 수는 없습니다.</p>
+
+            <h2>사이트가 제공하는 것</h2>
+            <ul>
+                <li>"본문으로 건너뛰기" 링크, 어떤 배경에서도 보이는 포커스 테두리, 키보드로 접근할 수 있는 모든 컨트롤.</li>
+                <li>시스템 설정 존중: 밝은 테마 또는 어두운 테마, 동작 줄이기, 고대비(Windows 대비 테마 포함).</li>
+                <li>모든 페이지의 "접근성" 버튼: 최대 200 % 글자 크기, 읽기 쉬운 서체, 줄 간격과 자간 넓히기, 링크 밑줄, 고대비, 동작 줄이기, 더 두꺼운 포커스 테두리. 선택한 내용은 브라우저에 저장되어 모든 Evanescent Echo 웹사이트에 적용되며, 어디로도 전송되지 않습니다.</li>
+                <li>10개 언어로 된 페이지. 화면 낭독기가 올바르게 읽도록 각 페이지의 언어가 지정되어 있습니다.</li>
+            </ul>
+
+            <h2>확인 방법</h2>
+            <p>변경 사항을 게시하기 전에 모든 페이지에서 자동 테스트를 실행합니다:</p>
+            <ul>
+                <li>axe-core로 WCAG 2.0, 2.1, 2.2의 A 및 AA 수준 규칙을 밝은 테마와 어두운 테마에서, 고대비를 켜고 끈 상태 모두에서 검사합니다.</li>
+                <li>너비 320픽셀과 375픽셀, 글자 크기 200 %, 넓힌 간격에서 가로 스크롤이 생기지 않는지 확인합니다.</li>
+                <li>키보드: Tab 키를 누르면 "본문으로 건너뛰기"가 가장 먼저 나오고, 접근성 패널에는 이름이 있으며 Esc로 닫히고 포커스가 버튼으로 돌아갑니다. 선택한 내용은 저장되어 다른 사이트에도 적용됩니다.</li>
+            </ul>
+            <p>자동 도구는 문제의 일부만 찾아냅니다. 마지막 확인: 2026년 12월 2일.</p>
+
+            <h2>알려진 한계</h2>
+            <ul>
+                <li>화면 낭독기(NVDA, JAWS, VoiceOver, TalkBack)로 직접 테스트한 적은 아직 없습니다.</li>
+                <li>일부 장식용 일러스트는 고대비에서도 고유의 색을 유지합니다.</li>
+                <li>여기에서 링크하는 다른 사이트의 페이지(GitHub 다운로드, Ko-fi, Google Play 등)는 제 것이 아니며, 그 접근성을 바꿀 수 없습니다.</li>
+                <li>읽기 쉬운 서체는 Google Fonts에서 가져오며, 켰을 때만 불러옵니다.</li>
+            </ul>
+
+            <h2>문제를 알려 주세요</h2>
+            <p>읽을 수 없는 페이지, 닿지 않는 컨트롤, 이 페이지의 잘못된 내용 등 불편한 점이 있다면 <a translate="no" href="mailto:support.evanescentecho@gmail.com">support.evanescentecho@gmail.com</a>으로 알려 주세요. 어떤 페이지였는지, 가능하다면 사용하시는 브라우저와 보조 기술도 알려 주세요. 모든 메시지를 직접 읽고, 문제를 고치거나 다른 방법으로 내용을 전해 드리도록 노력하겠습니다.</p>
+            <p class="lead">이 성명은 2026년 12월 2일 자체 평가로 작성되었습니다. 마지막 검토: 2026년 12월 2일.</p>
+        </article>
+
+        <!-- ===================== 中文 ===================== -->
+        <article class="trust" lang="zh">
+            <a href="index.html" class="back">← Evanescent Echo</a>
+            <h1>无障碍声明</h1>
+            <p class="lead">本声明适用于 Evanescent Echo 的网站：本门户以及 support-evanescentecho.github.io 下的各项目网站（Hours Lived、Echoes of Them，以及套件中陆续发布的其他应用）。关于应用本身，请参阅<a href="trust.html">你的数据与无障碍</a>。</p>
+
+            <div class="notice">
+                <p><strong>坦诚说明。</strong>这是由我（开发者）本人撰写的自我评估。没有任何监管机构、认证机构或独立审计人员审查过这些网站。本声明描述我做过和检查过的内容，并不是一份证书。</p>
+            </div>
+
+            <h2>符合状态</h2>
+            <p>目标是《Web 内容无障碍指南》（WCAG）2.2 的 AA 级，也是欧洲标准 EN 301 549 对网页采用的级别。这些网站<strong>部分符合</strong>：下面的自动检查没有发现问题，但页面尚未用屏幕阅读器进行人工测试，因此我不能说它们完全符合。</p>
+
+            <h2>网站提供的功能</h2>
+            <ul>
+                <li>"跳到正文"链接、在任何背景上都清晰可见的焦点框，以及所有可通过键盘操作的控件。</li>
+                <li>尊重你的系统设置：浅色或深色主题、减少动态效果和高对比度，包括 Windows 的对比度主题。</li>
+                <li>每个页面都有"无障碍"按钮：文字最大 200 %、易读字体、更大的行距和字距、链接下划线、高对比度、减少动态效果和更明显的焦点框。你的选择保存在浏览器中，适用于所有 Evanescent Echo 网站，不会发送到任何地方。</li>
+                <li>10 种语言的页面，每个页面都声明了语言，以便屏幕阅读器正确朗读。</li>
+            </ul>
+
+            <h2>检查方法</h2>
+            <p>在发布更改之前，我会对每个页面运行自动测试：</p>
+            <ul>
+                <li>使用 axe-core 检查 WCAG 2.0、2.1 和 2.2 的 A 级和 AA 级规则，覆盖浅色和深色主题，并分别在开启和关闭高对比度时进行。</li>
+                <li>在 320 和 375 像素宽度、文字 200 %、加大间距的情况下不出现横向滚动。</li>
+                <li>键盘：按 Tab 键时"跳到正文"排在最前，无障碍面板有名称，按 Esc 可关闭并把焦点还给其按钮。你的选择会被保存，并在其他网站上同样生效。</li>
+            </ul>
+            <p>自动工具只能发现部分问题。最近一次检查：2026 年 12 月 2 日。</p>
+
+            <h2>已知限制</h2>
+            <ul>
+                <li>页面尚未用屏幕阅读器（NVDA、JAWS、VoiceOver、TalkBack）进行人工测试。</li>
+                <li>部分装饰性插图在高对比度下仍保留自身的颜色。</li>
+                <li>从这里链接到的其他网站页面（如 GitHub 下载、Ko-fi 或 Google Play）不属于我，我无法改变它们的无障碍程度。</li>
+                <li>易读字体来自 Google Fonts，只有在你开启时才会加载。</li>
+            </ul>
+
+            <h2>告诉我遇到的问题</h2>
+            <p>如果有什么妨碍了你——读不了的页面、够不到的控件、本页中不正确的说法——请写信到 <a translate="no" href="mailto:support.evanescentecho@gmail.com">support.evanescentecho@gmail.com</a>。请告诉我是哪个页面，如果可以，也请告诉我你使用的浏览器和辅助技术。每封信我都会亲自阅读，并尽量修复问题或以其他方式为你提供内容。</p>
+            <p class="lead">本声明于 2026 年 12 月 2 日通过自我评估编写。最近一次审阅：2026 年 12 月 2 日。</p>
+        </article>
+    </main>
+
+    <footer>
+        <div class="footer-links">
+            <a href="index.html">Evanescent Echo</a>
+            <span>·</span>
+            <a href="trust.html" id="footer-trust">Your data and your access</a>
+            <span>·</span>
+            <a href="install.html" id="footer-install">Installing on Windows and Linux</a>
+            <span>·</span>
+            <a href="accessibility.html" id="footer-a11y">Accessibility statement</a>
+            <span>·</span>
+            <a translate="no" href="mailto:support.evanescentecho@gmail.com">support.evanescentecho@gmail.com</a>
+        </div>
+        <p id="footer-copy">© 2026 Evanescent Echo. All rights reserved. Independently crafted.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
